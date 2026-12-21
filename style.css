@@ -1,0 +1,18 @@
+:root { --ink: #12343b; --green: #1f7a5c; --tag: #ffd23f; --mist: #eef3f1; }
+body { background: var(--mist); color: var(--ink); }
+h1, h2, .brand, .total { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; }
+h2 { font-size: 1.25rem; }
+.topbar { background: var(--ink); color: #fff; padding: .75rem 0; }
+.brand { font-size: 1.5rem; }
+.panel { background: #fff; border: 1px solid #cfdcd8; border-radius: .75rem; padding: 1.25rem; }
+.join { max-width: 26rem; }
+.btn-main { background: var(--green); color: #fff; }
+.btn-main:hover { background: var(--ink); color: #fff; }
+.btn-tag { background: var(--tag); font-weight: 700; }
+.total { font-size: 1.5rem; }
+.progress { height: .9rem; }
+.progress-bar { background: var(--green); }
+.log { max-height: 16rem; overflow-y: auto; font-size: .9rem; }
+.log li { border-bottom: 1px solid var(--mist); padding: .3rem 0; }
+.item-name { min-width: 0; overflow-wrap: anywhere; }
+#receipt { display: none; }
